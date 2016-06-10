@@ -18,6 +18,10 @@ License: GNU General Public License
 
 Installation instructions are [here](https://github.com/tmcd82070/SDraw/blob/master/README.md)
 
+# Manual
+
+A technical PDF manual listing all functions and parameters is [here](https://cran.r-project.org/web/packages/SDraw/SDraw.pdf).  
+
 # Bugs
 
 https://github.com/tmcd82070/SDraw/issues
